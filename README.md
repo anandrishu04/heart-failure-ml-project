@@ -210,3 +210,30 @@ It was selected as the preferred model among the three evaluated algorithms. Fur
 **Project Category:** Machine Learning | Healthcare Analytics | Classification
 
 **Author:** Rishu Anand
+
+## Project Files
+
+| Resource | Link |
+|---|---|
+| Jupyter Notebook | [View Notebook](02_Notebook/Heart_Failure_30_Day_Readmission_Prediction.ipynb) |
+| Final PDF Report | [View Report](05_Final_Report/Heart_Failure_Readmission_Report.pdf) |
+| Editable Word Report | [View Word Report](05_Final_Report/Heart_Failure_Readmission_Report.docx) |
+| Model Comparison Results | [View Results](04_Results/Model_Comparison.csv) |
+
+## Project Visualizations
+
+All project graphs are available in the `03_Visualizations` folder.
+
+- Target Distribution
+- Confusion Matrices
+- Model Performance Comparison
+- ROC Curve Comparison
+- Training vs Testing Performance
+
+## Author
+
+**Rishu Anand**
+
+B.Tech – Artificial Intelligence and Data Science
+
+GitHub: [@anandrishu04](https://github.com/anandrishu04)
